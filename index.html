@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Angelo Delos Reyes Quimbo — Beauty, Bridal & Event Atelier</title>
+  <meta name="description" content="Luxury hair & makeup, bridal services, gown rentals, photography, and event packages by Angelo Delos Reyes Quimbo." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="page-noise" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#top" class="nav__logo" aria-label="Angelo Delos Reyes Quimbo home">
+        <img src="assets/angelo-logo.png" alt="Angelo Event Services" class="nav__logo-img" />
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#gowns">Gowns</a>
+        <a href="#love">Love</a>
+        <a href="#about">About</a>
+      </nav>
+      <a href="#contact" class="nav__cta">Book Consultation</a>
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__mobile" id="navMobile" hidden>
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#gowns">Gowns</a>
+      <a href="#love">Love</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="nav__mobile-cta">Book Consultation</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero hero--portrait">
+      <div class="hero__stage" aria-hidden="true">
+        <div class="hero__glow hero__glow--rose"></div>
+        <div class="hero__glow hero__glow--gold"></div>
+        <div class="hero__vignette"></div>
+      </div>
+
+      <div class="hero__layout">
+        <div class="hero__content">
+          <p class="hero__brand reveal">ANGELO</p>
+          <p class="hero__fullname reveal reveal-delay-1">Angelo Delos Reyes Quimbo</p>
+          <h1 class="hero__title reveal reveal-delay-2">
+            Creating Beautiful Moments for Life's Special Celebrations
+          </h1>
+          <p class="hero__lead reveal reveal-delay-3">
+            An atelier for hair & makeup, bridal artistry, couture gown rentals, and timeless event photography.
+          </p>
+          <div class="hero__actions reveal reveal-delay-3">
+            <a href="#contact" class="btn btn--gold">Begin Your Journey</a>
+            <a href="#services" class="btn btn--ghost">Explore Services</a>
+          </div>
+        </div>
+
+        <div class="hero__portrait reveal reveal-delay-2">
+          <div class="hero__portrait-aura" aria-hidden="true"></div>
+          <img
+            src="assets/angelo-hero.png"
+            alt="Angelo Delos Reyes Quimbo"
+            class="hero__image"
+          />
+          <div class="hero__portrait-fade" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div class="hero__scroll" aria-hidden="true">
+        <span>Discover</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section services" id="services">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="eyebrow">Our Artistry</p>
+          <h2 class="section__title">Services crafted for unforgettable days</h2>
+          <p class="section__desc">
+            From first look to final frame — every detail refined with grace, intention, and quiet luxury.
+          </p>
+        </header>
+
+        <div class="services__grid">
+          <article class="service-card reveal">
+            <div class="service-card__visual">
+              <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=900&q=80" alt="Hair and makeup artistry" />
+            </div>
+            <div class="service-card__body">
+              <span class="service-card__num">01</span>
+              <h3>Hair & Makeup</h3>
+              <p>Soft glam, classic bridal, and editorial beauty tailored to your features and celebration style.</p>
+            </div>
+          </article>
+
+          <article class="service-card reveal reveal-delay-1">
+            <div class="service-card__visual">
+              <img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?auto=format&fit=crop&w=900&q=80" alt="Bridal package styling" />
+            </div>
+            <div class="service-card__body">
+              <span class="service-card__num">02</span>
+              <h3>Bridal Packages</h3>
+              <p>Complete bridal beauty experiences including trials, day-of artistry, and attendant styling.</p>
+            </div>
+          </article>
+
+          <article class="service-card reveal reveal-delay-2">
+            <div class="service-card__visual">
+              <img src="https://images.unsplash.com/photo-1594552072238-b8a33785b261?auto=format&fit=crop&w=900&q=80" alt="Luxury gown and dress rentals" />
+            </div>
+            <div class="service-card__body">
+              <span class="service-card__num">03</span>
+              <h3>Gown & Dress Rentals</h3>
+              <p>Curated couture and designer pieces for weddings, debuts, and evenings that deserve presence.</p>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__visual">
+              <img src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?auto=format&fit=crop&w=900&q=80" alt="Wedding photography" />
+            </div>
+            <div class="service-card__body">
+              <span class="service-card__num">04</span>
+              <h3>Photography Services</h3>
+              <p>Romantic, light-filled imagery that preserves emotion, texture, and every quiet glance.</p>
+            </div>
+          </article>
+
+          <article class="service-card reveal reveal-delay-1">
+            <div class="service-card__visual">
+              <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=900&q=80" alt="Wedding and event packages" />
+            </div>
+            <div class="service-card__body">
+              <span class="service-card__num">05</span>
+              <h3>Wedding & Event Packages</h3>
+              <p>Seamless bundles combining beauty, wardrobe, and photography for stress-free celebrations.</p>
+            </div>
+          </article>
+
+          <article class="service-card reveal reveal-delay-2">
+            <div class="service-card__visual">
+              <img src="https://images.unsplash.com/photo-1478146059770-703ee9ad6c6a?auto=format&fit=crop&w=900&q=80" alt="Event styling details" />
+            </div>
+            <div class="service-card__body">
+              <span class="service-card__num">06</span>
+              <h3>Event Styling</h3>
+              <p>Thoughtful atmosphere design — florals, tablescapes, and finishing touches with editorial polish.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section class="section portfolio" id="portfolio">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="eyebrow">Portfolio</p>
+          <h2 class="section__title">Moments woven in light & silk</h2>
+          <p class="section__desc">
+            A glimpse into transformations, bridal portraits, gown collections, and celebrations we adore.
+          </p>
+        </header>
+
+        <div class="portfolio__filters reveal">
+          <button class="filter is-active" data-filter="all">All</button>
+          <button class="filter" data-filter="bridal">Bridal</button>
+          <button class="filter" data-filter="gowns">Gowns</button>
+          <button class="filter" data-filter="events">Events</button>
+          <button class="filter" data-filter="beauty">Beauty</button>
+        </div>
+
+        <div class="masonry">
+          <figure class="masonry__item reveal" data-category="bridal">
+            <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=800&q=80" alt="Bridal portrait in soft light" />
+            <figcaption><span>Bridal Look</span><em>Soft Romance</em></figcaption>
+          </figure>
+          <figure class="masonry__item masonry__item--tall reveal reveal-delay-1" data-category="gowns">
+            <img src="https://images.unsplash.com/photo-1549417229-aa67d3263c09?auto=format&fit=crop&w=800&q=80" alt="Ivory couture gown detail" />
+            <figcaption><span>Gown Collection</span><em>Ivory Veil</em></figcaption>
+          </figure>
+          <figure class="masonry__item reveal reveal-delay-2" data-category="beauty">
+            <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=800&q=80" alt="Luxury makeup flatlay" />
+            <figcaption><span>Beauty</span><em>Champagne Glow</em></figcaption>
+          </figure>
+          <figure class="masonry__item reveal" data-category="events">
+            <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=800&q=80" alt="Wedding table styling" />
+            <figcaption><span>Event Styling</span><em>Garden Soirée</em></figcaption>
+          </figure>
+          <figure class="masonry__item masonry__item--wide reveal reveal-delay-1" data-category="bridal">
+            <img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=1200&q=80" alt="Couple wedding moment" />
+            <figcaption><span>Wedding Day</span><em>Forever Begins</em></figcaption>
+          </figure>
+          <figure class="masonry__item reveal reveal-delay-2" data-category="gowns">
+            <img src="https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=800&q=80" alt="Blush evening gown" />
+            <figcaption><span>Gown Rental</span><em>Blush Atelier</em></figcaption>
+          </figure>
+          <figure class="masonry__item masonry__item--tall reveal" data-category="beauty">
+            <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=800&q=80" alt="Bridal hair transformation" />
+            <figcaption><span>Hair Artistry</span><em>Silk Waves</em></figcaption>
+          </figure>
+          <figure class="masonry__item reveal reveal-delay-1" data-category="events">
+            <img src="https://images.unsplash.com/photo-1460978812857-470ed1c77af0?auto=format&fit=crop&w=800&q=80" alt="Debut celebration moment" />
+            <figcaption><span>Debut</span><em>Coming of Light</em></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Gowns -->
+    <section class="section gowns" id="gowns">
+      <div class="container">
+        <header class="section__header section__header--split reveal">
+          <div>
+            <p class="eyebrow">Featured Collection</p>
+            <h2 class="section__title">Gowns that move like poetry</h2>
+          </div>
+          <p class="section__desc">
+            Designer silhouettes curated for brides, debutantes, and hosts who dress for the memory.
+          </p>
+        </header>
+
+        <div class="gown-rail">
+          <article class="gown-card reveal">
+            <div class="gown-card__image">
+              <img src="https://images.unsplash.com/photo-1594552072238-b8a33785b261?auto=format&fit=crop&w=900&q=80" alt="Celestine bridal gown" />
+              <div class="gown-card__overlay">
+                <a href="#contact" class="btn btn--glass">Inquire</a>
+              </div>
+            </div>
+            <div class="gown-card__meta">
+              <h3>The Celestine</h3>
+              <p>Ivory silk · Soft train</p>
+              <span class="gown-card__tag">Bridal</span>
+            </div>
+          </article>
+
+          <article class="gown-card reveal reveal-delay-1">
+            <div class="gown-card__image">
+              <img src="https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=900&q=80" alt="Rosaline evening gown" />
+              <div class="gown-card__overlay">
+                <a href="#contact" class="btn btn--glass">Inquire</a>
+              </div>
+            </div>
+            <div class="gown-card__meta">
+              <h3>The Rosaline</h3>
+              <p>Blush tulle · Corseted</p>
+              <span class="gown-card__tag">Debut</span>
+            </div>
+          </article>
+
+          <article class="gown-card reveal reveal-delay-2">
+            <div class="gown-card__image">
+              <img src="https://images.unsplash.com/photo-1549417229-aa67d3263c09?auto=format&fit=crop&w=900&q=80" alt="Nocturne cocktail dress" />
+              <div class="gown-card__overlay">
+                <a href="#contact" class="btn btn--glass">Inquire</a>
+              </div>
+            </div>
+            <div class="gown-card__meta">
+              <h3>The Nocturne</h3>
+              <p>Champagne satin · Column</p>
+              <span class="gown-card__tag">Evening</span>
+            </div>
+          </article>
+
+          <article class="gown-card reveal reveal-delay-3">
+            <div class="gown-card__image">
+              <img src="https://images.unsplash.com/photo-1583939003579-730e3913a3a5?auto=format&fit=crop&w=900&q=80" alt="Opaline ball gown" />
+              <div class="gown-card__overlay">
+                <a href="#contact" class="btn btn--glass">Inquire</a>
+              </div>
+            </div>
+            <div class="gown-card__meta">
+              <h3>The Opaline</h3>
+              <p>Pearl lace · Ball gown</p>
+              <span class="gown-card__tag">Wedding</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Client Love -->
+    <section class="section love" id="love">
+      <div class="love__backdrop" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="eyebrow">Client Love</p>
+          <h2 class="section__title">Stories whispered in gratitude</h2>
+          <p class="section__desc">
+            Real celebrations. Real emotion. The quiet confidence of feeling completely taken care of.
+          </p>
+        </header>
+
+        <div class="testimonials">
+          <article class="testimonial glass reveal">
+            <div class="testimonial__stars" aria-hidden="true">✦ ✦ ✦ ✦ ✦</div>
+            <blockquote>
+              “Angelo made my wedding morning feel like a dream sequence. Soft glam, perfect gown fit, and photographs that still stop me mid-scroll.”
+            </blockquote>
+            <footer>
+              <strong>Isabella M.</strong>
+              <span>Garden Wedding · Bridal Package</span>
+            </footer>
+          </article>
+
+          <article class="testimonial glass reveal reveal-delay-1">
+            <div class="testimonial__stars" aria-hidden="true">✦ ✦ ✦ ✦ ✦</div>
+            <blockquote>
+              “From debut gown rental to hair and makeup, every detail felt couture. Guests kept asking who styled me — that was the highest compliment.”
+            </blockquote>
+            <footer>
+              <strong>Camille R.</strong>
+              <span>Debut Celebration · Full Package</span>
+            </footer>
+          </article>
+
+          <article class="testimonial glass reveal reveal-delay-2">
+            <div class="testimonial__stars" aria-hidden="true">✦ ✦ ✦ ✦ ✦</div>
+            <blockquote>
+              “Elegant, calm, and endlessly polished. They transformed our intimate anniversary dinner into something magazine-worthy.”
+            </blockquote>
+            <footer>
+              <strong>Helena & James</strong>
+              <span>Anniversary Soirée · Styling + Photos</span>
+            </footer>
+          </article>
+        </div>
+
+        <div class="highlights reveal">
+          <div class="highlight">
+            <span class="highlight__num">420+</span>
+            <span class="highlight__label">Celebrations Styled</span>
+          </div>
+          <div class="highlight">
+            <span class="highlight__num">180</span>
+            <span class="highlight__label">Bridal Transformations</span>
+          </div>
+          <div class="highlight">
+            <span class="highlight__num">95</span>
+            <span class="highlight__label">Couture Pieces</span>
+          </div>
+          <div class="highlight">
+            <span class="highlight__num">12</span>
+            <span class="highlight__label">Years of Artistry</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about">
+      <div class="container about__grid">
+        <div class="about__visual reveal">
+          <div class="about__frame">
+            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=1000&q=80" alt="Angelo Delos Reyes Quimbo brand atmosphere" />
+          </div>
+          <div class="about__accent glass">
+            <p>Angelo Delos Reyes Quimbo</p>
+            <span>Beauty · Wardrobe · Memory</span>
+          </div>
+        </div>
+        <div class="about__copy reveal reveal-delay-1">
+          <p class="eyebrow">About the Brand</p>
+          <h2 class="section__title">Where dream events become living art</h2>
+          <p>
+            Angelo Delos Reyes Quimbo is a luxury event atelier devoted to brides, debut celebrants, and hosts who believe beauty should feel intentional. Hair & makeup artistry, gown couture rentals, photography, and thoughtful styling — united under one refined vision.
+          </p>
+          <p>
+            The approach is unhurried and personal — listening first, designing second, and delivering an experience that feels as exquisite as the final photographs.
+          </p>
+          <a href="#contact" class="text-link">Meet the atelier <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Luxury CTA -->
+    <section class="cta" id="contact">
+      <div class="cta__media">
+        <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=2000&q=80" alt="Romantic celebration atmosphere" />
+        <div class="cta__veil"></div>
+      </div>
+      <div class="cta__content reveal">
+        <p class="eyebrow eyebrow--light">Begin Here</p>
+        <h2>Let's Make Your Dream Event Unforgettable</h2>
+        <p>
+          Share your date, your vision, and the feeling you want to leave behind. We'll craft the rest with grace.
+        </p>
+        <div class="cta__actions">
+          <a href="mailto:hello@angeloquimbo.com" class="btn btn--gold">Contact the Atelier</a>
+          <a href="mailto:hello@angeloquimbo.com?subject=Booking%20Inquiry" class="btn btn--ghost-light">Book a Consultation</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#top" class="nav__logo">
+          <img src="assets/angelo-logo.png" alt="Angelo Event Services" class="nav__logo-img nav__logo-img--footer" />
+        </a>
+        <p class="footer__fullname">Angelo Delos Reyes Quimbo</p>
+        <p>Beauty, bridal, and event artistry for celebrations that deserve to be remembered beautifully.</p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Visit</h4>
+        <p>Cawayan, Masbate<br />Philippines</p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Contact</h4>
+        <p>
+          <a href="mailto:hello@angeloquimbo.com">hello@angeloquimbo.com</a><br />
+          <a href="tel:+639171234567">+63 917 123 4567</a>
+        </p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Follow</h4>
+        <div class="footer__social">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="Pinterest">Pinterest</a>
+          <a href="#" aria-label="Facebook">Facebook</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom container">
+      <p>© 2026 Angelo Delos Reyes Quimbo. Proposal concept for demonstration.</p>
+      <p class="footer__whisper">Crafted with quiet luxury</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
